@@ -1,0 +1,16 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "database": "${workspaceFolder:Entrega 1}/common_data/moviebig.db",
+            "name": "movie"
+        },
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "parazoo",
+            "database": "${workspaceFolder:Entrega 1}/practica 1/data/parazoo.db"
+        }
+    ]
+}

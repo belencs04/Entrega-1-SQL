@@ -1,0 +1,10 @@
+CODIGO: SQL-T4-4827
+MENSAJES_MIOS: 6 (5 preguntas + este prompt)
+PRIMER_MENSAJE: "Como comparar dos columnas en sql sin que afecten las minusculas/mayusculas"
+ULTIMO_MENSAJE: "Busco la palabra españa con %% pero no me sale"
+USO: Hiciste preguntas conceptuales (mayúsculas/minúsculas, extraer la hora, columnas calculadas, CASE con texto, LIKE). Escribí desde cero ejemplos genéricos para varios motores. No revisé ni corregí nada tuyo porque nunca pegaste consultas, enunciados ni datos.
+ERRORES: En tu código no se detectó ninguno, porque no lo compartiste. En el fallo del LIKE solo pude listar posibles causas, sin confirmar cuál era. Tampoco se detectaron errores en mis respuestas.
+CALIDAD: 4. Respuestas correctas y con varios motores, pero genéricas al no saber cuál usas.
+PROACTIVIDAD: 4. Avisé de trampas habituales (NULL, TRIM, índices) y pedí tu consulta y tu motor.
+INDEPENDENCIA: 3. Preguntaste conceptos en vez de pedir soluciones, pero no mostraste intentos propios.
+VEREDICTO: Apoyo. Expliqué técnicas; adaptarlas a tus ejercicios fue trabajo tuyo.
