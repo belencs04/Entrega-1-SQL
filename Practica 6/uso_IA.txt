@@ -1,0 +1,8 @@
+CODIGO: SQL-T4-4827
+MENSAJES_MIOS: 6
+PRIMER_MENSAJE: "Estructura de count en sql"
+ULTIMO_MENSAJE: "como se hace un average de la suma de todas las filas"
+USO: Pediste sintaxis y ejemplos teóricos de SQL (COUNT, COUNT DISTINCT, JOIN, CASE, CTE, contar NULL y AVG de SUM); escribí plantillas desde cero.
+ERRORES: Escribiste "COUNTDISTINT" junto y sin C, y "contal"; yo señalé la sintaxis correcta separada y corregí el error tipográfico al responder.
+CALIDAD/PROACTIVIDAD/INDEPENDENCIA: Calidad 2/5 (consultas breves y sin contexto). Proactividad 2/5 (solo pediste sintaxis teórica, sin aportar intentos propios ni responder sugerencias). Independencia 4/5 (usaste la IA solo para consultar estructuras básicas sin delegar ejercicios).
+VEREDICTO: Fui un apoyo puntual de consulta sintáctica; no sustituí tu trabajo porque nunca compartiste enunciados ni código de tus prácticas.
