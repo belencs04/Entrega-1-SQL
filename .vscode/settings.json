@@ -11,6 +11,19 @@
             "driver": "SQLite",
             "name": "parazoo",
             "database": "${workspaceFolder:Entrega 1}/practica 1/data/parazoo.db"
+        },
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "crash",
+            "database": "${workspaceFolder:Entrega 1}/Practica 6/data/crash.db"
+        },
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "world",
+            "database": "${workspaceFolder:Entrega 1}/Practica 6/data/world.db"
         }
-    ]
+    ],
+    "sqltools.autoOpenSessionFiles": false
 }
